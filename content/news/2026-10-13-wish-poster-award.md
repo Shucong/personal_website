@@ -1,6 +1,8 @@
 ---
 title: "Allen Seok Receives WISH Poster Award"
 date: 2026-10-13
+thumbnail: /media/news/wish-award-thumb.jpg
+thumbnail_alt: Allen Seok and mentors at the WISH Center poster award
 summary: "Congratulations to Allen Seok on receiving a Poster Award from Georgia Tech's Wearable Intelligent Systems and Healthcare Center."
 ---
 

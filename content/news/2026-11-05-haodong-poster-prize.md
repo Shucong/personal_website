@@ -1,6 +1,8 @@
 ---
 title: "Haodong Hu Wins Third-Place Poster Prize"
 date: 2026-11-05
+thumbnail: /media/news/haodong-poster-thumb.jpg
+thumbnail_alt: Haodong Hu holding his poster prize certificate
 summary: "Congratulations to Haodong Hu on winning third place and a $350 prize at Georgia Tech's Fall 2026 Poster Showcase."
 ---
 

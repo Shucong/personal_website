@@ -36,6 +36,7 @@ Soft actuators are polymeric materials that convert light, heat, liquid, or othe
 </div>
 
 <style>
+.article-metadata .article-date { display: none; }
 .theme-paper-list { display: grid; gap: 1.2rem; margin: 1.5rem 0 2rem; }
 .theme-paper { display: grid; grid-template-columns: minmax(210px, 34%) 1fr; gap: 1.4rem; align-items: center; padding: 1rem; border: 1px solid #ddd; border-radius: 6px; background: #fff; }
 .theme-paper-image { display: flex; align-items: center; justify-content: center; min-height: 150px; background: #fff; overflow: hidden; }

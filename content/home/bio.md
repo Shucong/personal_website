@@ -1,34 +1,40 @@
 ---
-# A Demo section created with the Blank widget.
-# Any elements can be added in the body: https://wowchemy.com/docs/writing-markdown-latex/
-# Add more sections by duplicating this file and customizing to your requirements.
-
-widget: about.avatar  # See https://wowchemy.com/docs/page-builder/
-headless: true  # This file represents a page section.
-weight: 1  # Order that this section will appear.
+widget: blank
+headless: true
+weight: 1
 title: ""
 subtitle: ""
 design:
-  # Choose how many columns the section has. Valid values: 1 or 2.
-  columns: '1'
+  columns: "1"
   background:
-    # Apply a background color, gradient, or image.
-    #   Uncomment (by removing `#`) an option to apply it.
-    #   Choose a light or dark text color by setting `text_color_light`.
-    #   Any HTML color name or Hex value is valid.
-    # color: navy
-    # gradient_start: DarkGreen
-    # gradient_end: ForestGreen
-    image:  colored_LCE_hex_tilted83.tif # Name of image in `static/media/`.  hex82.jpg
-    image_darken: 0.6
+    image: hex82.jpg
+    image_darken: 0.65
     image_size: cover
     image_position: center
     image_parallax: false
     text_color_light: true
-advanced:
-  css_style:
-  css_class: 
-  
-author: admin
 ---
 
+<div class="lab-hero">
+  <div class="lab-hero-kicker">GEORGIA TECH · SRM-LAB</div>
+  <h1>Soft Responsive<br>Materials Laboratory</h1>
+  <p class="lab-hero-affiliation">School of Materials Science and Engineering<br>School of Physics</p>
+  <p class="lab-hero-summary">We design responsive soft materials by connecting molecular interactions, phase behavior, and structural design.</p>
+  <a class="lab-hero-button" href="/opportunity/">Join the Lab <span aria-hidden="true">↗</span></a>
+</div>
+
+<style>
+#bio.home-section { padding-top: 0; padding-bottom: 0; }
+#bio .home-section-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7, 12, 20, .78) 0%, rgba(7, 12, 20, .5) 46%, rgba(7, 12, 20, .05) 100%); }
+#bio .lab-hero { min-height: min(610px, 76vh); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; max-width: 800px; padding: 5rem 0; color: #fff; }
+#bio .lab-hero-kicker { color: #e4d2a1; font-size: .76rem; letter-spacing: .14em; font-weight: 700; margin-bottom: 1.25rem; }
+#bio .lab-hero h1 { max-width: 800px; color: #fff; font-size: clamp(2.7rem, 5.4vw, 5rem); font-weight: 700; letter-spacing: -.045em; line-height: 1.05; margin: 0 0 1.35rem; }
+#bio .lab-hero-affiliation { font-size: 1rem; line-height: 1.55; margin: 0 0 1.15rem; color: rgba(255,255,255,.9); }
+#bio .lab-hero-summary { max-width: 580px; font-size: 1rem; line-height: 1.6; color: rgba(255,255,255,.85); margin: 0 0 1.6rem; }
+#bio .lab-hero-button { display: inline-flex; align-items: center; gap: 1rem; background: #fff; color: #161616; border-radius: 100px; padding: .7rem 1.3rem; font-size: .88rem; font-weight: 650; text-decoration: none; }
+#bio .lab-hero-button:hover { background: #f3e8ce; }
+@media (max-width: 767px) {
+  #bio .lab-hero { min-height: 520px; padding: 4rem 0; }
+  #bio .lab-hero h1 { font-size: clamp(2.3rem, 10vw, 3.8rem); }
+}
+</style>

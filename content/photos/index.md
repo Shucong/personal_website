@@ -11,25 +11,6 @@ subtitle: ""
 design:
   columns: '1'
 ---
-## **Microscopic world - Reconfigurable microstructures**
-
-<div style="display: flex; gap: 20px; align-items: center;">
-    <video width="500" autoplay muted>
-        <source src="combined.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-
-    <video width="300" autoplay muted>
-        <source src="video2.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-
-    <video width="300" autoplay muted>
-        <source src="video3.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-</div>
-
 ## **Lab Memories**
 ![](celebration.png)
 Celebrate our collaborative new paper published in Nature! (July 2026)

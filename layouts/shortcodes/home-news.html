@@ -1,0 +1,16 @@
+<div class="home-news-list">
+  {{ range first 3 (where site.RegularPages "Section" "news").ByDate.Reverse }}
+  {{ $page := . }}
+  <article class="home-news-item">
+    {{ with .Params.thumbnail }}
+    <img class="home-news-image" src="{{ . | relURL }}" alt="{{ $page.Params.thumbnail_alt | default "" }}" loading="lazy">
+    {{ end }}
+    <div class="home-news-copy">
+      <time class="home-news-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></h3>
+      <p>{{ .Params.summary | plainify }}</p>
+    </div>
+  </article>
+  {{ end }}
+  <a class="home-news-more" href="{{ "news/" | relURL }}">See all news →</a>
+</div>

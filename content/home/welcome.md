@@ -1,6 +1,7 @@
 ---
 widget: blank
 headless: true
+draft: true
 weight: 10
 
 title: ""
