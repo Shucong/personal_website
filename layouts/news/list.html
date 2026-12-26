@@ -8,36 +8,28 @@
 
   {{ range .Pages.ByDate.Reverse }}
 
-    <div style="margin-bottom: 1.2rem;">
+    <article class="news-entry">
 
-      <h2 style="margin-bottom: 0.15rem; font-weight: 700;">
-        {{ .Title }}
+      <div class="news-date">{{ .Date.Format "Jan 2, 2006" }}</div>
+      <h2>
+        <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
       </h2>
 
-      <div class="article-style"
-           style="font-size: 0.95rem; line-height: 1.45; margin-bottom: 0.15rem;">
-        {{ .Content }}
-      </div>
-
-      <div style="color: #777; font-size: 0.85rem; margin-top: 0; margin-bottom: 0;">
-        {{ .Date.Format "Jan 2, 2006" }}
-      </div>
-
-    </div>
+      <p>{{ .Params.summary | default .Summary | markdownify }}</p>
+      <a class="news-read-more" href="{{ .RelPermalink }}">Read more<span class="sr-only"> about {{ .Title | plainify }}</span></a>
+    </article>
 
   {{ end }}
 
 </div>
 
 <style>
-.article-style p {
-  margin-top: 0 !important;
-  margin-bottom: 0.25rem !important;
-}
-
-.article-style a {
-  font-size: 0.95rem;
-}
+.news-entry { padding: 1.5rem 0; border-bottom: 1px solid #e5e5e5; }
+.news-entry h2 { font-size: 1.35rem; margin: 0.25rem 0 0.45rem; font-weight: 700; }
+.news-entry h2 a { color: inherit; }
+.news-entry p { margin: 0 0 0.4rem; line-height: 1.5; }
+.news-date { color: #666; font-size: 0.9rem; }
+.news-read-more { font-weight: 600; }
 </style>
 
 {{ end }}
