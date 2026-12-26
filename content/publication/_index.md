@@ -186,7 +186,7 @@ header:
 .publication-page-content { max-width: 980px; margin: 0 auto; }
 .publication-intro { border-bottom: 1px solid #dedede; margin-bottom: 2.8rem; padding-bottom: 1.5rem; }
 .publication-intro p { color: #555; font-size: 1.05rem; line-height: 1.65; margin: 0; }
-.publication-intro a, .publication-entry a { color: #c93417; }
+.publication-intro a, .publication-entry a { color: #173f5f; }
 .publication-intro a { font-weight: 600; }
 .publication-year { margin-bottom: 3rem; }
 .publication-year h2 { border-bottom: 2px solid #222; font-size: 2rem; margin: 0 0 1.1rem; padding-bottom: 0.45rem; }
@@ -194,7 +194,7 @@ header:
 .publication-entry:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
 .publication-entry h3 { font-size: 1.18rem; line-height: 1.38; margin: 0 0 0.35rem; }
 .publication-entry h3 a { color: #222; text-decoration: none; }
-.publication-entry h3 a:hover { color: #c93417; text-decoration: underline; }
+.publication-entry h3 a:hover { color: #173f5f; text-decoration: underline; }
 .publication-authors, .publication-meta { color: #555; font-size: 0.94rem; line-height: 1.55; margin: 0; }
 .publication-meta { margin-top: 0.22rem; }
 .publication-meta em { color: #333; }

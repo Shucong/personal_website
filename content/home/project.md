@@ -20,8 +20,6 @@ advanced:
 <video autoplay muted loop playsinline preload="metadata" aria-label="Three-dimensional aerogel network and comparison of three hydrogels"><source src="/media/research/motion/air-permeable-preview.mp4" type="video/mp4"></video>
 <button class="research-video-play" type="button" aria-label="Play hydrogel video">Play</button>
 </div>
-<div class="research-video-caption">Air transport in hydrogels</div>
-<div class="research-theme-number">01</div>
 <h3>Hydrogels &amp; Transport</h3>
 <p>Water-rich polymer networks for controlled gas transport, water capture, and responsive swelling.</p>
 <a href="/project/hydrogel-origami-for-awh/">Explore this theme →</a>
@@ -32,8 +30,6 @@ advanced:
 <video autoplay muted loop playsinline preload="metadata" aria-label="Microposts moving together in a circular array"><source src="/media/research/motion/microposts.mp4" type="video/mp4"></video>
 <button class="research-video-play" type="button" aria-label="Play soft actuation video">Play</button>
 </div>
-<div class="research-video-caption">Light-guided motion in soft microstructures</div>
-<div class="research-theme-number">02</div>
 <h3>Soft Actuation &amp; Robotics</h3>
 <p>Molecular order and phase transitions translated into programmed motion and adaptive behavior.</p>
 <a href="/project/spiropyran/">Explore this theme →</a>
@@ -44,8 +40,6 @@ advanced:
 <video autoplay muted loop playsinline preload="metadata" aria-label="A responsive lattice changing shape"><source src="/media/research/motion/topology.mp4" type="video/mp4"></video>
 <button class="research-video-play" type="button" aria-label="Play reconfigurable architecture video">Play</button>
 </div>
-<div class="research-video-caption">Reconfigurable cellular microstructures</div>
-<div class="research-theme-number">03</div>
 <h3>Reconfigurable Architectures</h3>
 <p>Responsive materials and geometry combined to create structures with programmable transformations.</p>
 <a href="/project/cellular-metamaterials/">Explore this theme →</a>
@@ -63,10 +57,9 @@ advanced:
 .research-theme-figure.is-playing img { visibility: hidden; }
 .research-video-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); border: 1px solid #fff; border-radius: 4px; background: rgba(0, 0, 0, .75); color: #fff; padding: .45rem .9rem; cursor: pointer; }
 .research-video-play[hidden] { display: none; }
-.research-video-caption { color: #666; font-size: .73rem; line-height: 1.35; padding: .55rem 1.4rem 0; min-height: 3rem; }
-.research-theme-number, .research-theme-card h3, .research-theme-card p, .research-theme-card a { margin-left: 1.4rem; margin-right: 1.4rem; }
-.research-theme-number { margin-top: 1.2rem; margin-bottom: .35rem; color: #999; font-size: .78rem; font-weight: 700; letter-spacing: .08em; }
-.research-theme-card h3 { margin-top: 0; margin-bottom: .6rem; font-size: 1.2rem; font-weight: 700; line-height: 1.25; }
+.research-theme-card h3, .research-theme-card p, .research-theme-card a { margin-left: 1.4rem; margin-right: 1.4rem; }
+.research-theme-card h3 { margin-top: 1.25rem; margin-bottom: .6rem; font-size: 1.2rem; font-weight: 700; line-height: 1.25; }
+.research-theme-card a { color: #173f5f; }
 .research-theme-card p { margin-bottom: 1rem; font-size: .94rem; line-height: 1.5; }
 .research-theme-card a { margin-top: auto; font-weight: 650; text-decoration: none; }
 .research-theme-card a:hover { text-decoration: underline; }

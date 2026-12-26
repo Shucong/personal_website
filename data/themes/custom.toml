@@ -3,7 +3,7 @@ name = "Custom"
 
 [light]
   # Primary
-  primary = "#dd2c00"
+  primary = "#173f5f"
 
   # Menu
   menu_primary = "#000"

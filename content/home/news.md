@@ -18,7 +18,7 @@ design:
 .home-news-date { display: block; margin-bottom: .2rem; color: #777; font-size: .78rem; }
 .home-news-copy h3 { margin: 0 0 .25rem; font-size: 1.05rem; line-height: 1.3; }
 .home-news-copy h3 a { color: inherit; text-decoration: none; }
-.home-news-copy h3 a:hover { color: #e32b00; }
+.home-news-copy h3 a:hover { color: #173f5f; }
 .home-news-copy p { margin: 0; color: #555; font-size: .87rem; line-height: 1.5; }
 .home-news-more { display: inline-block; margin-top: 1.2rem; font-size: .9rem; font-weight: 650; }
 @media (max-width: 600px) {
