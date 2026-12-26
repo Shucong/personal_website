@@ -24,11 +24,14 @@ design:
 </div>
 
 <style>
-#bio.home-section { padding-top: 0; padding-bottom: 0; }
-#bio .home-section-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7, 12, 20, .78) 0%, rgba(7, 12, 20, .5) 46%, rgba(7, 12, 20, .05) 100%); }
-#bio .lab-hero { min-height: min(610px, 76vh); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; max-width: 800px; padding: 5rem 0; color: #fff; }
+#bio.home-section { margin-top: -70px; padding-top: 70px; padding-bottom: 0; }
+#bio.home-section > .container { width: 100%; max-width: none; padding-left: clamp(24px, 4vw, 72px); padding-right: clamp(24px, 4vw, 72px); }
+body #navbar-main { background-color: rgba(11, 18, 28, .88) !important; backdrop-filter: blur(10px); }
+body #navbar-main .container-xl { border-bottom-color: transparent; }
+#bio .home-section-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, #0b121c 0, #0b121c 70px, rgba(11, 18, 28, .7) 130px, rgba(11, 18, 28, 0) 250px), linear-gradient(90deg, rgba(7, 12, 20, .78) 0%, rgba(7, 12, 20, .5) 46%, rgba(7, 12, 20, .05) 100%); }
+#bio .lab-hero { min-height: min(610px, 76vh); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; max-width: 1050px; padding: 5rem 0; color: #fff; }
 #bio .lab-hero-kicker { color: #e4d2a1; font-size: .76rem; letter-spacing: .14em; font-weight: 700; margin-bottom: 1.25rem; }
-#bio .lab-hero h1 { max-width: 800px; color: #fff; font-size: clamp(2.7rem, 5.4vw, 5rem); font-weight: 700; letter-spacing: -.045em; line-height: 1.05; margin: 0 0 1.35rem; }
+#bio .lab-hero h1 { max-width: 1050px; color: #fff; font-size: clamp(2.7rem, 5vw, 4.5rem); font-weight: 500; letter-spacing: -.044em; line-height: 1.14; margin: 0 0 1.35rem; }
 #bio .lab-hero-affiliation { font-size: 1rem; line-height: 1.55; margin: 0 0 1.15rem; color: rgba(255,255,255,.9); }
 #bio .lab-hero-summary { max-width: 580px; font-size: 1rem; line-height: 1.6; color: rgba(255,255,255,.85); margin: 0 0 1.6rem; }
 #bio .lab-hero-button { display: inline-flex; align-items: center; gap: 1rem; background: #fff; color: #161616; border-radius: 100px; padding: .7rem 1.3rem; font-size: .88rem; font-weight: 650; text-decoration: none; }

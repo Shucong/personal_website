@@ -58,3 +58,57 @@
 .dark .portrait-title h3 {
   color: rgba(255, 255, 255, 1);
 }
+
+// Large headings follow the lab's clean, tightly spaced typographic style.
+body h1,
+body h2 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 500 !important;
+  letter-spacing: -.044em;
+  line-height: 1.14;
+}
+
+// A shared, understated navigation style that connects with the home hero.
+#navbar-main {
+  background-color: #0b121c !important;
+  box-shadow: none !important;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+#navbar-main .container-xl {
+  max-width: none;
+  width: 100%;
+  padding-left: clamp(24px, 4vw, 72px);
+  padding-right: clamp(24px, 4vw, 72px);
+}
+
+#navbar-main .navbar-brand {
+  color: #fff !important;
+  letter-spacing: -.025em;
+}
+
+#navbar-main .nav-link {
+  color: rgba(255, 255, 255, .9) !important;
+}
+
+#navbar-main .nav-link:hover,
+#navbar-main .nav-link.active {
+  color: #e4d2a1 !important;
+}
+
+@media (min-width: 992px) {
+  #navbar-main .container-xl {
+    min-height: 70px;
+    border-bottom: 1px solid rgba(255, 255, 255, .22);
+  }
+  #navbar-main #navbar-content { justify-content: center !important; }
+  #navbar-main .navbar-nav:not(.nav-icons) { gap: .5rem; }
+}
+
+@media (max-width: 991px) {
+  #navbar-main .navbar-collapse.show,
+  #navbar-main .navbar-collapse.collapsing {
+    background: #0b121c;
+  }
+}
