@@ -12,7 +12,6 @@ design:
     image_size: cover
     image_position: center
     image_parallax: false
-    text_color_light: true
 ---
 
 <div class="lab-hero">
@@ -25,7 +24,6 @@ design:
 
 <style>
 #bio.home-section { margin-top: -70px; padding-top: 70px; padding-bottom: 0; }
-#bio.home-section > .container { width: 100%; max-width: none; padding-left: clamp(24px, 4vw, 72px); padding-right: clamp(24px, 4vw, 72px); }
 body #navbar-main { background-color: rgba(11, 18, 28, .88) !important; backdrop-filter: blur(10px); }
 body #navbar-main .container-xl { border-bottom-color: transparent; }
 #bio .home-section-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, #0b121c 0, #0b121c 70px, rgba(11, 18, 28, .7) 130px, rgba(11, 18, 28, 0) 250px), linear-gradient(90deg, rgba(7, 12, 20, .78) 0%, rgba(7, 12, 20, .5) 46%, rgba(7, 12, 20, .05) 100%); }

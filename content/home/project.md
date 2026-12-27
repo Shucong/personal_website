@@ -22,7 +22,7 @@ advanced:
 </div>
 <h3>Hydrogels &amp; Transport</h3>
 <p>Water-rich polymer networks for controlled gas transport, water capture, and responsive swelling.</p>
-<a href="/project/hydrogel-origami-for-awh/">Explore this theme →</a>
+<a class="stretched-link" href="/project/hydrogel-origami-for-awh/" aria-label="Explore this theme (Hydrogels &amp; Transport)">Explore this theme →</a>
 </article>
 <article class="research-theme-card">
 <div class="research-theme-figure research-theme-video">
@@ -32,7 +32,7 @@ advanced:
 </div>
 <h3>Soft Actuation &amp; Robotics</h3>
 <p>Molecular order and phase transitions translated into programmed motion and adaptive behavior.</p>
-<a href="/project/spiropyran/">Explore this theme →</a>
+<a class="stretched-link" href="/project/spiropyran/" aria-label="Explore this theme (Soft Actuation &amp; Robotics)">Explore this theme →</a>
 </article>
 <article class="research-theme-card">
 <div class="research-theme-figure research-theme-video">
@@ -42,29 +42,49 @@ advanced:
 </div>
 <h3>Reconfigurable Architectures</h3>
 <p>Responsive materials and geometry combined to create structures with programmable transformations.</p>
-<a href="/project/cellular-metamaterials/">Explore this theme →</a>
+<a class="stretched-link" href="/project/cellular-metamaterials/" aria-label="Explore this theme (Reconfigurable Architectures)">Explore this theme →</a>
 </article>
 </div>
 
 <style>
-#project.home-section > .container { width: 94%; max-width: 1320px; }
-.research-theme-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; max-width: 1200px; margin: 1.5rem auto 1.2rem; }
-.research-theme-card { display: flex; flex-direction: column; padding: 0 0 1.4rem; border: 1px solid #ddd; border-radius: 6px; overflow: hidden; background: #fff; transition: transform .2s ease, box-shadow .2s ease; }
-.research-theme-card:hover { transform: translateY(-3px); box-shadow: 0 5px 18px rgba(0, 0, 0, .08); }
+.research-theme-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 1.8vw, 2.5rem);
+  margin: 1.5rem 0 1.2rem;
+}
+.research-theme-card {
+  --card-padding: clamp(1rem, 2vw, 2rem);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: var(--card-padding);
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  font-size: clamp(1rem, .6rem + .6vw, 1.35rem);
+}
+.research-theme-card:hover, .research-theme-card:focus-within { box-shadow: 0 5px 18px rgba(0, 0, 0, .1); }
+.research-theme-card:focus-within { outline: 3px solid #173f5f; outline-offset: 3px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .research-theme-card { transition: transform .2s ease, box-shadow .2s ease; }
+  .research-theme-card:hover { transform: translateY(-4px); }
+}
 .research-theme-figure { position: relative; aspect-ratio: 16 / 9; background: #0d1014; overflow: hidden; }
 .research-theme-figure img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; }
 .research-theme-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .research-theme-figure.is-playing img { visibility: hidden; }
-.research-video-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); border: 1px solid #fff; border-radius: 4px; background: rgba(0, 0, 0, .75); color: #fff; padding: .45rem .9rem; cursor: pointer; }
+/* Keep the play button above the link covering the card. */
+.research-video-play { position: absolute; z-index: 2; left: 50%; top: 50%; transform: translate(-50%, -50%); border: 1px solid #fff; border-radius: 4px; background: rgba(0, 0, 0, .75); color: #fff; padding: .45rem .9rem; cursor: pointer; }
 .research-video-play[hidden] { display: none; }
-.research-theme-card h3, .research-theme-card p, .research-theme-card a { margin-left: 1.4rem; margin-right: 1.4rem; }
-.research-theme-card h3 { margin-top: 1.25rem; margin-bottom: .6rem; font-size: 1.2rem; font-weight: 700; line-height: 1.25; }
-.research-theme-card a { color: #173f5f; }
-.research-theme-card p { margin-bottom: 1rem; font-size: .94rem; line-height: 1.5; }
-.research-theme-card a { margin-top: auto; font-weight: 650; text-decoration: none; }
-.research-theme-card a:hover { text-decoration: underline; }
+.research-theme-card h3, .research-theme-card p, .research-theme-card a { margin-inline: var(--card-padding); }
+.research-theme-card h3 { margin-top: var(--card-padding); margin-bottom: .5em; font-size: 1.2em; line-height: 1.25; text-wrap: balance; }
+.research-theme-card p { margin-bottom: 1em; font-size: .94em; line-height: 1.5; text-wrap: pretty; }
+.research-theme-card a { margin-top: auto; color: #173f5f; font-weight: 650; text-decoration: none; }
+.research-theme-card a:hover, .research-theme-card a:focus-visible { text-decoration: underline; }
 @media (max-width: 900px) {
-.research-theme-grid { grid-template-columns: 1fr; }
+  .research-theme-grid { grid-template-columns: minmax(0, 1fr); }
 }
 </style>
 
