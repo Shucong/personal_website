@@ -27,7 +27,7 @@ advanced:
 <article class="research-theme-card">
 <div class="research-theme-figure research-theme-video">
 <img src="/media/research/soft-actuation.png" alt="">
-<video autoplay muted loop playsinline preload="metadata" aria-label="Microposts moving together in a circular array"><source src="/media/research/motion/microposts.mp4" type="video/mp4"></video>
+<video autoplay muted loop playsinline preload="metadata" aria-label="A circular array of microposts followed by a single micropost in motion, with a 30 micrometre scale bar"><source src="/media/research/motion/microposts-sequence-short.mp4" type="video/mp4"></video>
 <button class="research-video-play" type="button" aria-label="Play soft actuation video">Play</button>
 </div>
 <h3>Soft Actuation &amp; Robotics</h3>

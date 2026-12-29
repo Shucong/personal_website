@@ -9,14 +9,20 @@
   {{ range .Pages.ByDate.Reverse }}
 
     <article class="news-entry">
-
-      <div class="news-date">{{ .Date.Format "Jan 2, 2006" }}</div>
-      <h2>
-        <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
-      </h2>
-
-      <p>{{ .Params.summary | default .Summary | markdownify }}</p>
-      <a class="news-read-more" href="{{ .RelPermalink }}">Read more<span class="sr-only"> about {{ .Title | plainify }}</span></a>
+      {{ $page := . }}
+      <div class="news-entry-copy">
+        <div class="news-date">{{ .Date.Format "Jan 2, 2006" }}</div>
+        <h2>
+          <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
+        </h2>
+        <p>{{ .Params.summary | default .Summary | markdownify }}</p>
+        <a class="news-read-more" href="{{ .RelPermalink }}">Read more<span class="sr-only"> about {{ .Title | plainify }}</span></a>
+      </div>
+      {{ with .Params.thumbnail }}
+      <a class="news-preview" href="{{ $page.RelPermalink }}" aria-label="Read {{ $page.Title | plainify }}">
+        <img src="{{ . | relURL }}" alt="" loading="lazy">
+      </a>
+      {{ end }}
     </article>
 
   {{ end }}
@@ -24,12 +30,19 @@
 </div>
 
 <style>
-.news-entry { padding: 1.5rem 0; border-bottom: 1px solid #e5e5e5; }
+.news-entry { display: flex; align-items: center; gap: 1.5rem; padding: 1.5rem 0; border-bottom: 1px solid #e5e5e5; }
+.news-entry-copy { flex: 1; min-width: 0; }
+.news-preview { display: block; flex: 0 0 144px; width: 144px; }
+.news-preview img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 30%; border-radius: 4px; }
 .news-entry h2 { font-size: 1.35rem; margin: 0.25rem 0 0.45rem; font-weight: 700; }
 .news-entry h2 a { color: inherit; }
 .news-entry p { margin: 0 0 0.4rem; line-height: 1.5; }
 .news-date { color: #666; font-size: 0.9rem; }
 .news-read-more { font-weight: 600; }
+@media (max-width: 600px) {
+  .news-entry { align-items: flex-start; gap: .85rem; }
+  .news-preview { flex-basis: 88px; width: 88px; }
+}
 </style>
 
 {{ end }}
