@@ -19,7 +19,7 @@ design:
   <h1>Soft Responsive<br>Materials Laboratory</h1>
   <p class="lab-hero-affiliation">School of Materials Science and Engineering<br>School of Physics</p>
   <p class="lab-hero-summary">We design responsive soft materials by connecting molecular interactions, phase behavior, and structural design.</p>
-  <a class="lab-hero-button" href="/opportunity/">Join the Lab <span aria-hidden="true">↗</span></a>
+  <a class="lab-hero-button" href="/opportunity/">Join the Lab <svg class="lab-hero-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </div>
 
 <style>
@@ -33,6 +33,7 @@ body #navbar-main .container-xl { border-bottom-color: transparent; }
 #bio .lab-hero-affiliation { font-size: 1rem; line-height: 1.55; margin: 0 0 1.15rem; color: rgba(255,255,255,.9); }
 #bio .lab-hero-summary { max-width: 580px; font-size: 1rem; line-height: 1.6; color: rgba(255,255,255,.85); margin: 0 0 1.6rem; }
 #bio .lab-hero-button { display: inline-flex; align-items: center; gap: 1rem; background: #fff; color: #161616; border-radius: 100px; padding: .7rem 1.3rem; font-size: .88rem; font-weight: 650; text-decoration: none; }
+#bio .lab-hero-arrow { display: block; flex: none; width: 1em; height: 1em; }
 #bio .lab-hero-button:hover { background: #f3e8ce; }
 @media (max-width: 767px) {
   #bio .lab-hero { min-height: 520px; padding: 4rem 0; }
